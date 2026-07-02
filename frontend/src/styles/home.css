@@ -1,0 +1,100 @@
+.hero {
+  background-size: cover;
+  background-position: center;
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-inner {
+  max-width: 640px;
+}
+
+.hero .eyebrow {
+  color: var(--color-gold-light);
+}
+
+.hero h1 {
+  color: var(--color-cream);
+  font-size: 3.4rem;
+}
+
+.hero h1 span {
+  color: var(--color-gold-light);
+  font-style: italic;
+}
+
+.hero-sub {
+  color: var(--color-cream-deep);
+  font-size: 1.05rem;
+  max-width: 480px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.btn-outline-light {
+  color: var(--color-cream);
+  border-color: var(--color-cream);
+}
+
+.btn-outline-light:hover {
+  background: var(--color-cream);
+  color: var(--color-black);
+}
+
+.how-it-works {
+  padding: var(--space-6) var(--space-4);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: var(--space-5);
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.step {
+  text-align: center;
+  padding: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.step-number {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--color-gold);
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  padding-bottom: var(--space-6);
+}
+
+.gallery img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+@media (max-width: 720px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .steps-grid,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
